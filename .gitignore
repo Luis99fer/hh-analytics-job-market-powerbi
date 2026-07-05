@@ -1,0 +1,39 @@
+# Power BI temporary files
+*.tmp
+*.temp
+~$*.pbix
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local datasets and databases
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep project documentation and report files
+!reports/*.pbix
+!notebooks/*.ipynb
